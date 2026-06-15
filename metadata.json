@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday Adel",
+  "description": "Kado digital premium, romantis, dan elegan untuk ulang tahun Adel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
